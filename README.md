@@ -1,4 +1,4 @@
-# helpnest-intercom
+# @helpnest/intercom
 
 Migrate your Intercom Articles to HelpNest in one command.
 
@@ -6,7 +6,7 @@ Migrate your Intercom Articles to HelpNest in one command.
 
 ## What it does
 
-`helpnest-intercom` connects to the Intercom Help Center API, pulls your
+`@helpnest/intercom` connects to the Intercom Help Center API, pulls your
 collections and articles, converts the HTML body of each article to
 Markdown, then creates them in your HelpNest instance via the REST API.
 
@@ -33,14 +33,14 @@ Migration order:
 **Global install (recommended for repeated use):**
 
 ```bash
-npm install -g helpnest-intercom
+npm install -g @helpnest/intercom
 helpnest-intercom migrate --help
 ```
 
 **One-off via npx (no install required):**
 
 ```bash
-npx helpnest-intercom migrate --help
+npx @helpnest/intercom migrate --help
 ```
 
 ---
@@ -74,7 +74,7 @@ All options can be supplied via environment variables instead of flags.
 INTERCOM_ACCESS_TOKEN=your_token \
 HELPNEST_URL=https://help.yourcompany.com \
 HELPNEST_API_KEY=hn_your_api_key \
-  npx helpnest-intercom migrate --dry-run
+  npx @helpnest/intercom migrate --dry-run
 ```
 
 ### Full migration (published articles only)
@@ -83,13 +83,13 @@ HELPNEST_API_KEY=hn_your_api_key \
 INTERCOM_ACCESS_TOKEN=your_token \
 HELPNEST_URL=https://help.yourcompany.com \
 HELPNEST_API_KEY=hn_your_api_key \
-  npx helpnest-intercom migrate
+  npx @helpnest/intercom migrate
 ```
 
 ### Migrate all articles (published + draft)
 
 ```bash
-npx helpnest-intercom migrate \
+npx @helpnest/intercom migrate \
   --intercom-token your_token \
   --helpnest-url https://help.yourcompany.com \
   --helpnest-key hn_your_api_key \
@@ -99,7 +99,7 @@ npx helpnest-intercom migrate \
 ### Migrate collections only
 
 ```bash
-npx helpnest-intercom migrate \
+npx @helpnest/intercom migrate \
   --intercom-token your_token \
   --helpnest-url https://help.yourcompany.com \
   --helpnest-key hn_your_api_key \
